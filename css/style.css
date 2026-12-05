@@ -53,6 +53,7 @@ h2 { font-size: clamp(1.6rem, 4.5vw, 2.25rem); }
 h3 { font-size: 1.25rem; }
 
 p { margin: 0 0 1rem; }
+.einleitung { max-width: 44rem; }
 
 a { color: var(--gruen); text-underline-offset: 0.2em; }
 a:hover { color: var(--akzent-dunkel); }
@@ -347,7 +348,11 @@ section { padding: 3.5rem 0; }
   transition: transform 0.2s ease;
 }
 .sticky-cta .button { display: block; width: 100%; }
-.sticky-cta.versteckt { transform: translateY(110%); }
+.sticky-cta.versteckt {
+  transform: translateY(110%);
+  visibility: hidden; /* nicht per Tab erreichbar, solange versteckt */
+  transition: transform 0.2s ease, visibility 0s linear 0.2s;
+}
 @media (prefers-reduced-motion: reduce) {
   .sticky-cta { transition: none; }
 }
