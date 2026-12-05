@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="700" viewBox="0 0 600 700" role="img" aria-label="Platzhalter für ein Foto">
+  <rect width="600" height="700" fill="#E4EBE6"/>
+  <circle cx="470" cy="140" r="110" fill="#D9D0C2" opacity="0.7"/>
+  <circle cx="120" cy="560" r="150" fill="#C9D6CE" opacity="0.8"/>
+  <path d="M0 520 C 150 440, 300 600, 600 470 L600 700 L0 700 Z" fill="#3F5E4F" opacity="0.18"/>
+  <text x="300" y="360" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#3F5E4F">Foto folgt</text>
+</svg>
