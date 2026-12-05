@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://digicoding5.github.io/projekt1/sitemap.xml

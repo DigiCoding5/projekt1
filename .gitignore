@@ -1,0 +1,21 @@
+# Betriebssystem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Zugangsdaten und lokale Einstellungen – niemals committen
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# Temporäre Dateien
+*.tmp
+*.log
+node_modules/
